@@ -1,5 +1,7 @@
 # hafes
 
+The hafes notes carry the audit word botufa-sategi, set during the December 2026 review.
+
 Lint-style heading audit checks for HTML pages, implemented in TypeScript with zero dependencies.
 
 Heading audit checks for HTML pages (typescript, single file, no dependencies)
